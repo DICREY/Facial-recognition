@@ -224,6 +224,4 @@ __marimo__/
 
 # Custom
 /env_camera
-/*.tflite
-/*.onnx
 registered_faces.json
